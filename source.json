@@ -1,1 +1,118 @@
-{"name":"OneDuo 官方源 · SideStore","identifier":"app.oneduo.source","subtitle":"首次同步中","apps":[],"news":[]}
+{
+  "name": "OneDuo 官方源 · SideStore",
+  "identifier": "app.oneduo.source",
+  "subtitle": "抖多 · 果多 · 音多 · Force Duo（SideStore 兼容版）",
+  "description": "抖多 · 果多 · 音多 官方软件源，添加一次即可获取全部 App，每个 App 保留最近两个版本。安装包为未签名 IPA，需要自备证书签名。",
+  "iconURL": "https://dl.oneduo.app/oneduo/catalog/icons/douduo.png",
+  "website": "https://oneduo.app",
+  "tintColor": "FE2C55",
+  "apps": [
+    {
+      "name": "抖多",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://dl.oneduo.app/douduo/app-icon.png",
+      "tintColor": "FE2C55",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "OneDuo",
+      "version": "3.0.3",
+      "versionDate": "2026-12-15T07:51:56Z",
+      "versionDescription": "DouDuo 3.0.3\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://dl.oneduo.app/douduo/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
+      "size": 22953725,
+      "versions": [
+        {
+          "version": "3.0.3",
+          "date": "2026-12-15T07:51:56Z",
+          "localizedDescription": "DouDuo 3.0.3\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/douduo/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
+          "size": 22953725
+        },
+        {
+          "version": "3.0.2",
+          "date": "2026-12-14T19:19:18Z",
+          "localizedDescription": "抖多 3.0.2 · 灵动岛进度圈\n\n包为未签名 IPA，需要自行签名安装。\n\n3.0 以来的全部更新都在下面：先是 3.0.2，再是 3.0.1，最后是 3.0 的完整说明。\n\n3.0.2\n- 灵动岛进度圈：沉浸模式播放时，进度画成一圈彩虹，套在灵动岛外面（Duo 外屏套在前摄外面），配色跟导航胶囊外圈一样。暂停、刷到直播卡、打开别的页面时收起；刘海屏、Duo 展开大屏不画。设置 → 界面 →「灵动岛进度圈」可关。\n- 时间 / 电池显示调整：\n  - 直板机：沉浸模式、概念界面都照常显示。\n  - Duo 外屏：概念界面播放时藏，暂停就回来；消息、我的页面也藏。\n  - Duo 内屏：概念界面照常显示。\n- 私信里点分享来的视频打不开时，会自动换一种方式重取一次；还是不行就提示「视频暂时打不开」，不再没反应。\n\n3.0.1\n- 修复：直播间发言后立刻掉登录（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n3.0 更新内容\n新默认（可以自己改回）\n- 界面默认换成新的「概念」模式，黑边默认用封面模糊铺底。\n- 升级上来也会切一次，首页会提示一句；不喜欢可以在 设置 → 界面 里换回「默认 / 简洁 / 极简 / 经典」，黑边填充关掉就是纯黑。改过之后不会再被改回来。\n- 「概念」需要 iOS 27.1 及以上，更低的系统保持原来的界面。\n\n概念界面\n- 右下角一根导航胶囊（推荐 / 直播 / 信息 / 我的 / 更多），视频进度画在胶囊外圈。\n- 按钮列居中；屏幕矮或横放时图标和间隙自动缩小，不换排版。\n…完整说明见发行版页面",
+          "downloadURL": "https://dl.oneduo.app/douduo/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
+          "size": 22953125
+        }
+      ]
+    },
+    {
+      "name": "果多",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
+      "tintColor": "EE3B45",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "OneDuo",
+      "version": "1.3.0",
+      "versionDate": "2026-12-10T19:03:26Z",
+      "versionDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://dl.oneduo.app/guoduo/v1.3.0/GuoDuo-1.3.0-unsigned.ipa",
+      "size": 11056223,
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-10T19:03:26Z",
+          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v1.3.0/GuoDuo-1.3.0-unsigned.ipa",
+          "size": 11056223
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-08T07:42:45Z",
+          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v1.2.0/GuoDuo-1.2.0-unsigned.ipa",
+          "size": 10929187
+        }
+      ]
+    },
+    {
+      "name": "音多",
+      "subtitle": "音多 · 音乐本无门户",
+      "localizedDescription": "音多 — 音乐本无门户。多平台音乐聚合播放器，歌词落进鱼池，适配 iPhone Duo 折叠屏与普通 iPhone。安装包为未签名 IPA，需要自行签名安装。",
+      "iconURL": "https://dl.oneduo.app/yinduo/app-icon.png",
+      "tintColor": "E8553D",
+      "bundleIdentifier": "me.rrmm.yinduo",
+      "developerName": "OneDuo",
+      "version": "2.2",
+      "versionDate": "2026-12-15T00:00:00Z",
+      "versionDescription": "音多 2.2\n- 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n- 外屏展开的菜单不再遮住摄像头\n- 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n- 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n- 折叠屏歌词句间不再整块空白，下一句提前顶上来\n- 减弱动态效果下，CD 架也能左右滑动浏览专辑\n- 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n- 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n- 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n- 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://dl.oneduo.app/yinduo/v2.2/YinDuo-2.2-unsigned.ipa",
+      "size": 67620373,
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-15T00:00:00Z",
+          "localizedDescription": "音多 2.2\n- 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n- 外屏展开的菜单不再遮住摄像头\n- 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n- 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n- 折叠屏歌词句间不再整块空白，下一句提前顶上来\n- 减弱动态效果下，CD 架也能左右滑动浏览专辑\n- 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n- 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n- 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n- 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.2/YinDuo-2.2-unsigned.ipa",
+          "size": 67620373
+        }
+      ]
+    },
+    {
+      "name": "Force Duo",
+      "subtitle": "强制旧 SDK App 以 iPhone Duo 全屏运行 · 2.1",
+      "localizedDescription": "Force Duo 2.1：把仍按旧 SDK 编译的 App 强制以最新 SDK 运行，未适配 iPhone Duo 的应用不再回退 iPad 布局/黑边。安装包为未签名 IPA，需自行签名。依赖系统漏洞，系统更新可能失效，仅供个人学习交流。",
+      "iconURL": "https://dl.oneduo.app/forceduo/app-icon.png",
+      "tintColor": "5E5CE6",
+      "bundleIdentifier": "com.34306.forceDuo",
+      "developerName": "OneDuo",
+      "version": "2.1",
+      "versionDate": "2026-12-13T17:56:08Z",
+      "versionDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
+      "downloadURL": "https://dl.oneduo.app/forceduo/v2.1/ForceDuo-2.1-unsigned.ipa",
+      "size": 534724,
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://dl.oneduo.app/forceduo/v2.1/ForceDuo-2.1-unsigned.ipa",
+          "size": 534724
+        }
+      ]
+    }
+  ],
+  "news": []
+}
