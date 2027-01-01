@@ -2,7 +2,7 @@
   "name": "OneDuo 官方源 · SideStore",
   "identifier": "app.oneduo.source",
   "subtitle": "抖多 · 果多 · 音多 · Force Duo（SideStore 兼容版）",
-  "description": "抖多 · 果多 · 音多 官方软件源，添加一次即可获取全部 App，每个 App 保留最近两个版本。安装包为未签名 IPA，需要自备证书签名。",
+  "description": "抖多 · 果多 · 音多 · 特多 官方软件源，添加一次即可获取全部 App，每个 App 保留最近两个版本。安装包为未签名 IPA，需要自备证书签名。",
   "iconURL": "https://dl.oneduo.app/oneduo/catalog/icons/douduo.png",
   "website": "https://oneduo.app",
   "tintColor": "FE2C55",
@@ -75,18 +75,41 @@
       "tintColor": "E8553D",
       "bundleIdentifier": "me.rrmm.yinduo",
       "developerName": "OneDuo",
-      "version": "2.4",
+      "version": "2.5",
       "versionDate": "2027-01-01T00:00:00Z",
-      "versionDescription": "音多 2.4\n- 换新图标：玻璃锦鲤音符\n- 长按播放键的菜单新增「定时关闭」，到点音乐渐弱后停止；进睡眠模式会接着原来的时间走\n- 队列空着时点播放，直接放融合推荐\n- 专辑架翻到后面会提前续歌，推荐没有新歌时用推荐歌单、电台和榜单接上\n- 来电、语音输入等短暂打断结束后自动接着放；别的 App 正在出声时不抢\n- 修复没有声音却显示正在播放，恢复时从停下的位置接着放\n- 修复汽水登录的安全验证窗口被其它页面挤掉；短信验证码可以直接在 App 里填\n- 修复收藏、评论数字太长时叠在一起\n- 修复评论还在加载时先闪出「加载失败」\n- 调整安装包内的应用名称，修复 AltStore、SideStore 安装时注册失败；桌面上仍显示「音多」\n- 源码开源：https://github.com/81199000/YinDuo",
-      "downloadURL": "https://dl.oneduo.app/yinduo/v2.4/YinDuo-2.4-unsigned.ipa",
-      "size": 68924928,
+      "versionDescription": "音多 2.5\niPhone / Mac 换新图标（声波鱼）；右下胶囊第三键换成「更多」，气泡贴在按钮正上方带弹出动画；副标题只留音质音效和平台全名\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://dl.oneduo.app/yinduo/v2.5/YinDuo-2.5-unsigned.ipa",
+      "size": 69647924,
       "versions": [
         {
-          "version": "2.4",
+          "version": "2.5",
           "date": "2027-01-01T00:00:00Z",
-          "localizedDescription": "音多 2.4\n- 换新图标：玻璃锦鲤音符\n- 长按播放键的菜单新增「定时关闭」，到点音乐渐弱后停止；进睡眠模式会接着原来的时间走\n- 队列空着时点播放，直接放融合推荐\n- 专辑架翻到后面会提前续歌，推荐没有新歌时用推荐歌单、电台和榜单接上\n- 来电、语音输入等短暂打断结束后自动接着放；别的 App 正在出声时不抢\n- 修复没有声音却显示正在播放，恢复时从停下的位置接着放\n- 修复汽水登录的安全验证窗口被其它页面挤掉；短信验证码可以直接在 App 里填\n- 修复收藏、评论数字太长时叠在一起\n- 修复评论还在加载时先闪出「加载失败」\n- 调整安装包内的应用名称，修复 AltStore、SideStore 安装时注册失败；桌面上仍显示「音多」\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://dl.oneduo.app/yinduo/v2.4/YinDuo-2.4-unsigned.ipa",
-          "size": 68924928
+          "localizedDescription": "音多 2.5\niPhone / Mac 换新图标（声波鱼）；右下胶囊第三键换成「更多」，气泡贴在按钮正上方带弹出动画；副标题只留音质音效和平台全名\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.5/YinDuo-2.5-unsigned.ipa",
+          "size": 69647924
+        }
+      ]
+    },
+    {
+      "name": "特多",
+      "subtitle": "特斯拉车机远程控制（需 root）",
+      "localizedDescription": "特多：特斯拉 Intel Atom (MCU2) / AMD Ryzen 车机的远程控制 App。车机 root 并装好 car-agent 后，可以在手机上开关车机功能（FSD 控制、一键召唤、摄像头、剧院视频、禁止 OTA 更新等）、安装车机 App，支持扫码加车。",
+      "iconURL": "https://dl.oneduo.app/teduo/app-icon.png",
+      "tintColor": "E8553D",
+      "bundleIdentifier": "me.rrmm.teslaconsole",
+      "developerName": "OneDuo",
+      "version": "1.4.3",
+      "versionDate": "2027-01-01T14:45:02Z",
+      "versionDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
+      "downloadURL": "https://dl.oneduo.app/teduo/v1.4.3/Teduo-1.4.3-unsigned.ipa",
+      "size": 440943,
+      "versions": [
+        {
+          "version": "1.4.3",
+          "date": "2027-01-01T14:45:02Z",
+          "localizedDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
+          "downloadURL": "https://dl.oneduo.app/teduo/v1.4.3/Teduo-1.4.3-unsigned.ipa",
+          "size": 440943
         }
       ]
     },
