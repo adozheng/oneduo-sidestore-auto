@@ -98,18 +98,25 @@
       "tintColor": "E8553D",
       "bundleIdentifier": "me.rrmm.teslaconsole",
       "developerName": "OneDuo",
-      "version": "1.4.3",
-      "versionDate": "2027-01-01T14:45:02Z",
-      "versionDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
-      "downloadURL": "https://dl.oneduo.app/teduo/v1.4.3/Teduo-1.4.3-unsigned.ipa",
-      "size": 440943,
+      "version": "1.5.4",
+      "versionDate": "2027-01-02T06:40:00Z",
+      "versionDescription": "特多 1.5.4（build 23）\n\n改进\n- 扫描附近车辆：改成全量扫 192.168.0.0/16 全部 65534 个地址 + 手机当前网卡网段（WiFi / 手机热点 172.20.10.x）\n- 多线程原生 TCP 探测（160 线程，非阻塞 connect + poll 180ms，不走 URLSession），命中端口后再用 HTTP 确认为特多车机；约 30–60 秒，带进度（已探测 x/65534）",
+      "downloadURL": "https://dl.oneduo.app/teduo/v1.5.4/Teduo-1.5.4-unsigned.ipa",
+      "size": 680338,
       "versions": [
         {
-          "version": "1.4.3",
-          "date": "2027-01-01T14:45:02Z",
-          "localizedDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
-          "downloadURL": "https://dl.oneduo.app/teduo/v1.4.3/Teduo-1.4.3-unsigned.ipa",
-          "size": 440943
+          "version": "1.5.4",
+          "date": "2027-01-02T06:40:00Z",
+          "localizedDescription": "特多 1.5.4（build 23）\n\n改进\n- 扫描附近车辆：改成全量扫 192.168.0.0/16 全部 65534 个地址 + 手机当前网卡网段（WiFi / 手机热点 172.20.10.x）\n- 多线程原生 TCP 探测（160 线程，非阻塞 connect + poll 180ms，不走 URLSession），命中端口后再用 HTTP 确认为特多车机；约 30–60 秒，带进度（已探测 x/65534）",
+          "downloadURL": "https://dl.oneduo.app/teduo/v1.5.4/Teduo-1.5.4-unsigned.ipa",
+          "size": 680338
+        },
+        {
+          "version": "1.5.3",
+          "date": "2027-01-02T06:25:00Z",
+          "localizedDescription": "特多 1.5.3（build 22）\n\n修复\n- 修复「扫描附近车辆」点下去界面卡死：扫描调度改到后台线程，不再阻塞主线程；共享会话 + 并发 96，跨网段（含 192.168.1/10/20/30）整轮约 5～10 秒，带进度百分比",
+          "downloadURL": "https://dl.oneduo.app/teduo/v1.5.3/Teduo-1.5.3-unsigned.ipa",
+          "size": 676881
         }
       ]
     },
